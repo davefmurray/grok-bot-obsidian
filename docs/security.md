@@ -27,6 +27,7 @@ Vault access rules:
 - No reading .env, keychains, SSH keys, browser cookie DBs
 - No exfiltrating note bodies into public git/issues/chat beyond what the human asked to publish
 - Summarize private ops; don't paste raw PII into public channels
+- Ops vault (Markdown/Obsidian) ≠ Grok home scratch memory ≠ session logs — do not collapse those trees
 ```
 
 ## Public repos vs private vaults

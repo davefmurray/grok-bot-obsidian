@@ -27,13 +27,17 @@ A vault is:
 
 | Layer | Job |
 |---|---|
-| **Vault** | Durable ops truth: projects, decisions, handoffs, maps, rules |
+| **Vault** | Durable ops truth: projects, decisions, handoffs, maps, rules (Markdown/Obsidian on your Mac) |
 | **Chat** | Steering, questions, short-lived coordination |
-| **Session logs** | Evidence of what was said |
+| **Session logs** | Evidence of what was said (transcript archive) |
+| **Semantic memory** | Experimental vector recall (separate from the vault) |
+| **Grok home scratch** | Cloud `/workspace` notes — NOT the ops vault |
 | **Tiny always-on memory** | Stable preferences only |
 | **Secrets store** | Tokens/keys — never the vault |
 
 **Logs are not memory. Durable notes are memory.**
+
+The ops vault (Markdown/Obsidian) ≠ session logs ≠ semantic memory ≠ chat. Grok's home scratch memory (experimental notes under the Grok home dir / cloud `/workspace` memory tree) is **NOT** the ops vault. Do not collapse those trees.
 
 ## Capture phrases (human → agent)
 
