@@ -6,6 +6,8 @@ Not a second always-on HQ agent stack.
 Not a cloud dump of your notes.  
 A **local-computer + Markdown source-of-truth** pattern you can copy.
 
+**Quick path:** Point Grok at the vault folder on the always-on Mac. Use Obsidian as the human UI. Add Local REST API only if you need app-mediated or remote access — not required for local Grok.
+
 > Built from a live multi-agent HQ setup (Aug 2026): Hermes ops agent + Grok Bot teammate sharing one human-readable Command Vault.
 
 ## Why this exists
@@ -105,14 +107,18 @@ These scripts only print structure + bootstrap headings — not private note bod
 ## Mental model (print this on the wall)
 
 ```text
-Obsidian vault  = durable, human-readable source of truth
-Chat / Discord  = control surface (not the archive)
-Agent session DB = transcript evidence
-Tiny always-on memory = preferences only
-Secrets           = env/keychain — NEVER the vault
+Obsidian vault         = durable, human-readable source of truth (ops ledger)
+Chat / Discord         = control surface (not the archive)
+Agent session logs     = transcript evidence
+Semantic memory        = experimental vector recall (separate from the vault)
+Grok home scratch      = cloud /workspace notes (NOT the ops vault)
+Tiny always-on memory  = preferences only
+Secrets                = env/keychain — NEVER the vault
 ```
 
 **Core rule:** If it should matter next week, promote it to the vault.
+
+**Key split:** The ops vault (Markdown/Obsidian on your Mac) ≠ session logs ≠ semantic memory ≠ chat. Grok's home scratch memory (experimental notes under the Grok home dir / cloud `/workspace` memory tree) is **NOT** the ops vault. Do not collapse those trees.
 
 ## Repo map
 
@@ -120,6 +126,7 @@ Secrets           = env/keychain — NEVER the vault
 |---|---|
 | `docs/why-obsidian-for-agents.md` | Why Markdown beats hidden memory |
 | `docs/local-computer-access.md` | Grok Bot local exec + macOS notes |
+| `docs/local-rest-api.md` | Optional secondary access via community plugin |
 | `docs/vault-layout.md` | Folder conventions that scale |
 | `docs/security.md` | What never goes in notes |
 | `docs/multi-agent.md` | Hermes / peer bots coexistence pointers |
